@@ -5,4 +5,4 @@ May 3, 2022
 - Update around the table
 - Minutes/Feedback from DOMA meeting on April 27
 - WG document: OAM
-- NAI submissions
+- NAI submissions from the WG
